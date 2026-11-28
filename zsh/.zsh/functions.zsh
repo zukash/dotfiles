@@ -6,6 +6,13 @@ notify() {
        "$DISCORD_WEBHOOK_URL"
 }
 
+# Start Codex with the current directory trusted
+codex() {
+  command env TERM_PROGRAM=ghostty codex --search \
+    -c "projects={\"$PWD\"={trust_level=\"trusted\"}}" \
+    "$@"
+}
+
 # FZF integration with z for directory jumping
 fzf-z-search() {
   local res=$(z | sort -rn | cut -c 12- | fzf-tmux -p)
