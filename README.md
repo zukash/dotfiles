@@ -33,8 +33,10 @@ mise install
 
 ## Included
 
-zsh, mise, VS Code, Neovim, tmux, OpenCode, Ghostty, Yazi, and
-platform-specific Karabiner and AeroSpace configurations. Agent skills include
+zsh, mise, VS Code, Neovim, tmux, OpenCode, Ghostty, Yazi, Vimium, and
+platform-specific Karabiner and AeroSpace configurations. Vimium's custom CSS
+and key mappings are kept in `vimium/` and can be pasted into the extension
+settings. Agent skills include
 `hunk-fix`, `hunk-comment`, and `hunk-pr` for working with Hunk review sessions.
 
 Herdr local plugins are kept under `herdr/plugins/`. Link them with:

@@ -1,0 +1,8 @@
+unmap r
+unmap l
+unmap t
+unmap b
+unmap o
+unmap /
+map p togglePinTab
+map F LinkHints.activateModeToOpenInNewForegroundTab
