@@ -60,15 +60,7 @@ command = """
   repo_path="$repo_root/$repo_label"
   repo_label=${repo_path#"$repo_root"/*/}
 
-  workspace_id=$(herdr workspace list |
-    jq -r --arg label "$repo_label" \
-      "first(.result.workspaces[] | select(.label == \\$label) | .workspace_id) // empty")
-
-  if [ -n "$workspace_id" ]; then
-    herdr workspace focus "$workspace_id"
-  else
-    herdr workspace create --cwd "$repo_path" --label "$repo_label" --focus
-  fi
+  herdr worktree open --cwd "$repo_path" --path "$repo_path" --label "$repo_label" --focus
 """
 description = "open ghq repo as herdr workspace"
 width = "50%"
